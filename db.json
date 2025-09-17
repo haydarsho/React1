@@ -1,0 +1,25 @@
+{
+  "user": [
+    {
+      "name": "Jacob Jones",
+      "city": "Dushanbe",
+      "status": "InActive",
+      "phone": "88888 0090",
+      "id": "1"
+    },
+    {
+      "name": "Jenny Wilson",
+      "city": "Kulob",
+      "status": "Active",
+      "phone": "88888 0090",
+      "id": "2"
+    },
+    {
+      "name": "Guy Hawkins",
+      "city": "Dushanbe",
+      "status": "InActive",
+      "phone": "88888 0090",
+      "id": "3"
+    }
+  ]
+}
